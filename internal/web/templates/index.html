@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicio de archivos 📁</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>📁 Servicio de archivos</h1>
+    <p class="sub">Sube un archivo y descárgalo cuando quieras.</p>
+
+    <form class="subir" method="post" action="/upload" enctype="multipart/form-data">
+      <input type="file" name="file" required>
+      <button type="submit">Subir</button>
+    </form>
+
+    <h2>Archivos</h2>
+    {{if .}}
+    <ul class="lista">
+      {{range .}}
+      <li>
+        <span class="nombre">📄 {{.Name}}</span>
+        <span class="tam">{{.SizeHuman}}</span>
+        <a class="descargar" href="/files/{{.Name}}">⬇️ Descargar</a>
+      </li>
+      {{end}}
+    </ul>
+    {{else}}
+    <p class="vacio">Todavía no hay archivos. ¡Sube el primero!</p>
+    {{end}}
+  </main>
+</body>
+</html>
