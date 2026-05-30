@@ -1,0 +1,4 @@
+/file-service-go
+/uploads/
+*.test
+.DS_Store
