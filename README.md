@@ -1,5 +1,9 @@
 # Servicio de archivos (Go)
 
+[![CI](https://github.com/samuelcatalanz123/file-service-go/actions/workflows/ci.yml/badge.svg)](https://github.com/samuelcatalanz123/file-service-go/actions/workflows/ci.yml)
+![Go](https://img.shields.io/badge/Go-1.26-00ADD8?logo=go&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 App web para **subir archivos** desde una página y **descargarlos** después.
 Hecha en **Go**. Aprende a manejar subidas de archivos (`multipart/form-data`),
 guardarlos en disco y servirlos.
